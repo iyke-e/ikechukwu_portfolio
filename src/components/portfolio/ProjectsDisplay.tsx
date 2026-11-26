@@ -42,7 +42,7 @@ const ProjectsDisplay = ({ project }: { project: ProjectProp[] }) => {
             className={
               index === project.length - 1
                 ? ""
-                : "border-b border-foreground/20"
+                : "border-b border-white/5"
             }
           >
             <ProjectCard
@@ -51,6 +51,7 @@ const ProjectsDisplay = ({ project }: { project: ProjectProp[] }) => {
               title={item.name}
               description={item.description}
               imagebg={item.imageUrl}
+              onOpenDetail={() => handleOpenModal(item)}
             />
           </div>
         ))}

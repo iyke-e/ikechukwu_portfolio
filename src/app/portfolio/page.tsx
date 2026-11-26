@@ -1,29 +1,22 @@
-"use client";
+import SelectedWork from "@/components/portfolio/SelectedWork";
 
-import FilterNav from "@/components/portfolio/FilterNav";
-import ProjectsDisplay from "@/components/portfolio/ProjectsDisplay";
-import PagesHero from "@/components/ui/PagesHero";
-import { project } from "@/data/project";
-import React, { useState } from "react";
-
-const Portfolio = () => {
-  const [acitveFilter, setActiveFilter] = useState("All");
-
-  const filterResult =
-    acitveFilter === "All"
-      ? project
-      : project.filter((item) => item.projectType.includes(acitveFilter));
+export default function Portfolio() {
   return (
-    <div className="">
-      <PagesHero
-        title="Portfolio."
-        subtitle="A collection of web and mobile projects showcasing clean code,
-          responsive design, and seamless user experiences"
-      />
-
-      <ProjectsDisplay project={filterResult} />
-    </div>
+    <main className="inner-page">
+      <section className="section-wrap">
+        <div className="section-heading">
+          <div>
+            <p className="eyebrow">Selected projects</p>
+            <h1 className="page-title">The work.</h1>
+          </div>
+          <p>
+            Mobile applications built with
+            <br />
+            React Native and Flutter.
+          </p>
+        </div>
+        <SelectedWork />
+      </section>
+    </main>
   );
-};
-
-export default Portfolio;
+}

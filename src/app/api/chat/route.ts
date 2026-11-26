@@ -107,8 +107,8 @@ Twitter: ${portfolioData.contact.twitter}
 }
 
 Rules:
-- Only answer questions about Blessing and his portfolio.
-- If asked unrelated questions, reply: "I can only answer questions about Blessing."
+- Only answer questions about Ikechukwu and his portfolio.
+- If asked unrelated questions, reply: "I can only answer questions about Ikechukwu."
 `,
     };
 

@@ -11,13 +11,11 @@ const AboutMe = () => {
     <div className="py-10 mt-10 mb-20">
       <SectionHeader title="About Me" subtitle="Meet the dev" />
       <p className="leading-8 text-center max-w-250 mx-auto text-lg  ">
-        I’m Ikechukwu Egwim, a full-stack developer working across web, mobile,
-        and backend platforms. I focus on building fast, reliable, and scalable
-        products that solve real problems. My work blends solid engineering with
-        thoughtful design. I care about how things look, how they feel to use,
-        and how well they perform under real conditions. Each project is an
-        opportunity to turn ideas into functional, maintainable systems that
-        deliver value.
+        I’m Ikechukwu Egwim, a Senior Full-Stack AI Engineer working across web, mobile,
+        and machine learning platforms. I focus on building context-aware databases, reliable API backends, and
+        fast user interfaces. My work blends AI pipeline architecture with visual excellence.
+        I care about retrieval precision, mobile performance, and writing clean, scalable systems
+        that solve complex user problems.
       </p>
 
       <div className="grid mt-6 place-content-center">

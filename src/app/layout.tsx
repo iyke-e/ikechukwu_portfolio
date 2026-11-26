@@ -2,17 +2,13 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/Footer";
-import { gsap } from "gsap";
-
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { SplitText } from "gsap/SplitText";
-
-gsap.registerPlugin(ScrollTrigger, SplitText);
+import ThemeProvider from "@/components/ui/ThemeProvider";
+import CursorFollower from "@/components/ui/CursorFollower";
 
 export const metadata: Metadata = {
-  title: "Ikechukwu Egwim Portfolio Website",
+  title: "Ikechukwu Egwim — Mobile Developer",
   description:
-    "Explore Ikechukwu’s portfolio: innovative web and mobile apps, frontend development, and projects showcasing modern software solutions.",
+    "Minimal portfolio of Ikechukwu Egwim, a mobile developer specializing in React Native and Flutter. Major projects include LincHere, Voice of the East, and CrestMonie.",
   icons: {
     icon: "/logo.svg",
   },
@@ -26,10 +22,13 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head></head>
-      <body className={`antialiased`}>
-        <Header />
-        {children}
-        <Footer />
+      <body id="top" className="antialiased">
+        <ThemeProvider>
+          <CursorFollower />
+          <Header />
+          {children}
+          <Footer />
+        </ThemeProvider>
       </body>
     </html>
   );

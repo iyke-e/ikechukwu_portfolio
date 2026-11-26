@@ -39,3 +39,18 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Standalone portfolio projects
+projects/**/node_modules/
+projects/**/.next/
+projects/**/.expo/
+projects/**/dist/
+projects/**/data/
+projects/**/target/
+projects/**/android/
+projects/**/ios/
+projects/**/*.gguf
+projects/**/.toolchain/
+projects/**/.gradle-cache/
+projects/**/*-diagnostic.log
+!projects/**/.env.example

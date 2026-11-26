@@ -1,34 +1,34 @@
 export const experiences = [
   {
-    role: "Mobile Development Trainee",
-    company: "Rise Academy",
+    role: "Software Developer (Contract)",
+    company: "Aries Solutions",
     type: "Remote",
     description:
-      "Delivered production-ready React Native features with Expo, built 10+ reusable UI components adopted across projects, and improved app consistency and development speed.",
-    year: "Jan 2025 – July 2025",
+      "Primary mobile frontend developer on LincHere, building the Flutter app from UI implementation to backend API integration with Riverpod, Dio, and Socket.IO.",
+    year: "Aug 2026 – Present",
   },
   {
-    role: "Frontend Developer",
+    role: "Mobile Developer, React Native (Contract)",
+    company: "Talent Factory Africa (Rise)",
+    type: "Remote",
+    description:
+      "Led mobile development of Voice of the East, shipping authentication, offline storage, push notifications, and end-to-end Google Play release.",
+    year: "Feb 2026 – Apr 2026",
+  },
+  {
+    role: "Mobile Development Trainee",
+    company: "Rise",
+    type: "Remote",
+    description:
+      "Built 10+ reusable UI components adopted across team projects and shipped production features in React Native and Expo.",
+    year: "Jan 2025 – Dec 2025",
+  },
+  {
+    role: "Frontend & Mobile Developer",
     company: "Integrated Software Services Ltd (ISSL)",
     type: "Onsite",
     description:
-      "Built a production-ready web project using Next.js, React, Tailwind CSS, and supporting libraries. Delivered fully responsive interfaces, integrated APIs, and optimized performance—achieving a 15% faster load time compared to the legacy stack.",
-    year: "May 2024 - Nov 2024",
-  },
-  {
-    role: "Software Engineering Intern",
-    company: "Acme Software Labs",
-    type: "Remote",
-    description:
-      "Collaborated with the engineering team to develop and test REST APIs. Fixed 12+ critical bugs and implemented new features that improved system reliability.",
-    year: "Jun 2023 – Aug 2023",
-  },
-  {
-    role: "Graphic Designer",
-    company: "Miracle Ventures",
-    type: "Onsite",
-    description:
-      "Created 50+ marketing assets (banners, book covers, flyers, wedding invites etc.) that strengthened client branding and drove a 25% boost in campaign engagement.",
-    year: "2019 – 2022",
+      "Built reusable financial dashboard components and integrated backend APIs for Crestmonie (Flutter & Firebase), plus responsive web interfaces with Next.js.",
+    year: "May 2024 – Nov 2024",
   },
 ];

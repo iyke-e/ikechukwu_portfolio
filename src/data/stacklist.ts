@@ -31,7 +31,6 @@ import Tensorflow from "@/assets/tensorflow.svg";
 import Langchain from "@/assets/langchain.svg";
 import OpenAI from "@/assets/openai.svg";
 import Flutter from "@/assets/flutter.svg";
-import ExpoGo from "@/assets/expo.svg";
 
 export interface StackItem {
   name: string;
@@ -51,50 +50,46 @@ export const stackList: StackItem[] = [
   // ===== FRONTEND =====
   { name: "Next.js", icon: Next, category: "frontend" },
   { name: "React.js", icon: ReactIcon, category: "frontend" },
+  { name: "TypeScript", icon: Ts, category: "frontend" },
   { name: "Tailwind CSS", icon: Tailwind, category: "frontend" },
+  { name: "JavaScript", icon: Js, category: "frontend" },
+  { name: "Zustand", icon: Zustand, category: "frontend" },
+  { name: "Redux", icon: Redux, category: "frontend" },
   { name: "HTML5", icon: HTML, category: "frontend" },
   { name: "CSS3", icon: CSS, category: "frontend" },
-  { name: "JavaScript", icon: Js, category: "frontend" },
-  { name: "TypeScript", icon: Ts, category: "frontend" },
-  { name: "Redux", icon: Redux, category: "frontend" },
-  { name: "Zustand", icon: Zustand, category: "frontend" },
   { name: "Vite", icon: Vite, category: "frontend" },
 
   // ===== BACKEND =====
   { name: "Node.js", icon: Node, category: "backend" },
+  { name: "Python", icon: Python, category: "backend" },
+  { name: "FastAPI", icon: FastAPI, category: "backend" },
   { name: "Express.js", icon: Express, category: "backend" },
-  // { name: "FastAPI", icon: FastAPI, category: "backend" },
-  // { name: "Python", icon: Python, category: "backend" },
-  { name: "Firebase", icon: Firebase, category: "backend" },
+  { name: "Prisma ORM", icon: Prisma, category: "backend" },
   { name: "Supabase", icon: Supabase, category: "backend" },
-  // { name: "Prisma ORM", icon: Prisma, category: "backend" },
+  { name: "Firebase", icon: Firebase, category: "backend" },
 
   // ===== DATABASE =====
-  { name: "MongoDB", icon: MongoDB, category: "backend" },
-  { name: "PostgreSQL", icon: Postgres, category: "backend" },
+  { name: "PostgreSQL", icon: Postgres, category: "database" },
+  { name: "MongoDB", icon: MongoDB, category: "database" },
 
   // ===== MOBILE =====
-  { name: "Expo", icon: ExpoGo, category: "mobile" },
   { name: "React Native", icon: ReactIcon, category: "mobile" },
-  // { name: "Flutter", icon: Flutter, category: "mobile" },
-  { name: "Android", icon: Android, category: "mobile" },
+  { name: "Expo", icon: Expo, category: "mobile" },
+  { name: "Flutter", icon: Flutter, category: "mobile" },
   { name: "iOS", icon: IOS, category: "mobile" },
+  { name: "Android", icon: Android, category: "mobile" },
 
-  // ===== DEVOPS =====
-  { name: "Docker", icon: Docker, category: "backend" },
-  // { name: "AWS", icon: AWS, category: "devops" },
-  { name: "Vercel", icon: Vercel, category: "tools" },
+  // ===== AI / ML =====
+  { name: "OpenAI API", icon: OpenAI, category: "ai" },
+  { name: "LangChain", icon: Langchain, category: "ai" },
+  { name: "TensorFlow", icon: Tensorflow, category: "ai" },
 
-  // // ===== AI / ML =====
-  // { name: "TensorFlow", icon: Tensorflow, category: "ai" },
-  // { name: "LangChain", icon: Langchain, category: "ai" },
-  // { name: "OpenAI API", icon: OpenAI, category: "ai" },
-
-  // ===== DESIGN =====
-  { name: "Figma", icon: Figma, category: "tools" },
-
-  // ===== TOOLS =====
+  // ===== DEVOPS & TOOLS =====
+  { name: "Docker", icon: Docker, category: "devops" },
+  { name: "AWS", icon: AWS, category: "devops" },
+  { name: "Vercel", icon: Vercel, category: "devops" },
   { name: "Git", icon: Git, category: "tools" },
   { name: "GitHub", icon: Github, category: "tools" },
+  { name: "Figma", icon: Figma, category: "design" },
   { name: "VS Code", icon: Vscode, category: "tools" },
 ];

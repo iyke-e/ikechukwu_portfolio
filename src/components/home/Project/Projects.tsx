@@ -1,21 +1,16 @@
 import React from "react";
-import Button from "@/components/ui/Button";
-import Link from "next/link";
-import SectionHeader from "@/components/ui/SectionHeader";
+import PagesHero from "@/components/ui/PagesHero";
 import FeaturedProjects from "./FeaturedProjects";
 
 const Projects = () => {
   return (
     <div className="py-10">
-      <SectionHeader title="Feature Projects" subtitle="Recent Case Studies" />
+      <PagesHero 
+        title="Projects." 
+        subtitle="A showcase of multi-agent swarm platforms, local on-device mobile AI wrappers, custom HNSW vector databases, and edge CMS personalization routers."
+      />
 
       <FeaturedProjects />
-
-      <div className="grid mt-6 place-content-center">
-        <Link href="/portfolio">
-          <Button variant="white">See All project</Button>
-        </Link>
-      </div>
     </div>
   );
 };

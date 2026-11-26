@@ -72,16 +72,25 @@ const MobileMenu = ({
               <Link
                 onClick={closeMenu}
                 className="text-2xl hover:text-gray-500"
-                href={"/portfolio"}
+                href={"/#projects"}
               >
-                Portfolio
+                Projects
               </Link>
             </li>
             <li id="link">
               <Link
                 onClick={closeMenu}
                 className="text-2xl hover:text-gray-500"
-                href={"/about"}
+                href={"/#experience"}
+              >
+                History
+              </Link>
+            </li>
+            <li id="link">
+              <Link
+                onClick={closeMenu}
+                className="text-2xl hover:text-gray-500"
+                href={"/#about"}
               >
                 About
               </Link>
@@ -90,7 +99,7 @@ const MobileMenu = ({
               <Link
                 onClick={closeMenu}
                 className="text-2xl hover:text-gray-500"
-                href={"/contact"}
+                href={"/#contact"}
               >
                 Contact
               </Link>
